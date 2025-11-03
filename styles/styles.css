@@ -14,11 +14,35 @@
 
 .regular-table-50 {
     width: 50%;
-   text-align: left;
+    text-align: left;
 
 }
 
 .regular-table-25 {
     width: 25%;
-   text-align: center;
+    text-align: center;
 }
+
+.th-color-1 {
+    background-color: blue;
+    color: aliceblue;
+}
+
+.td-color {
+    background-color: rgb(164, 224, 224);
+    color: rgb(0, 0, 0);
+}
+
+.the-booleaner {
+    color: rgb(32, 181, 192);
+    background-color: white;
+}
+
+.data {
+    color: rgb(153, 150, 150);
+    background-color: white;
+}
+
+.giallo {
+    background-color: yellow;
+    color: black;}
